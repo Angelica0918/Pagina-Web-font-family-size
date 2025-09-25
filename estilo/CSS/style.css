@@ -1,0 +1,40 @@
+#articulo-3{
+            color: green;
+        } 
+        h1
+        {
+            color: blue;
+        }
+        
+        h2{
+            color: peru;
+        }
+        
+    .texto-morado{
+        
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 38px;
+        color: purple;
+    }
+    .texto-cyan{
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 22px;
+        color: cyan;
+        
+    }
+    .texto-rosa{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 15px;
+        color: pink;
+    }
+    .texto-naranja{
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: 15px;
+        color: orange;
+
+    }
+    .texto-gris{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+        color: gray;
+    }
